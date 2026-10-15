@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nandhinikrishnan119/leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2652-sum-multiples](https://github.com/Nandhinikrishnan119/leetcode_problems/tree/master/2652-sum-multiples) |
 ## Sliding Window
 |  |
 | ------- |
